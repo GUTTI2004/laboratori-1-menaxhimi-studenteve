@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rVfHn2tt27c9PboF3_XQ">
+    <mxGraphModel dx="1068" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-10" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-3">
+          <mxGeometry relative="1" x="0.0074" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-11" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-12" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-13" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-15" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-16" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Perdoruesi" vertex="1">
+          <mxGeometry height="60" width="30" x="160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-17" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;verticalAlign=top;" value="Sistemi i menaxhimit te studenteve" vertex="1">
+          <mxGeometry height="400" width="226" x="230" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-19" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;dashed=1;" target="EISfpEgT8ENVkXRWEwUk-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-20" connectable="0" parent="EISfpEgT8ENVkXRWEwUk-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Include" vertex="1">
+          <mxGeometry relative="1" x="-0.0951" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Rregjistro studentin" vertex="1">
+          <mxGeometry height="40" width="190" x="250" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Shiko listen e studenteve" vertex="1">
+          <mxGeometry height="40" width="190" x="248" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Kerko studentin" vertex="1">
+          <mxGeometry height="40" width="190" x="248" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-21" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;dashed=1;" target="EISfpEgT8ENVkXRWEwUk-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-22" connectable="0" parent="EISfpEgT8ENVkXRWEwUk-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Include" vertex="1">
+          <mxGeometry relative="1" x="0.0113" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Modifiko studentin" vertex="1">
+          <mxGeometry height="40" width="190" x="248" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Fshi studentin" vertex="1">
+          <mxGeometry height="40" width="190" x="248" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Shiko numrin total" vertex="1">
+          <mxGeometry height="40" width="190" x="250" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Valido emrin dhe kontrollo dublikatat" vertex="1">
+          <mxGeometry height="50" width="190" x="248" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="EISfpEgT8ENVkXRWEwUk-14" edge="1" parent="1" source="EISfpEgT8ENVkXRWEwUk-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.047;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EISfpEgT8ENVkXRWEwUk-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
