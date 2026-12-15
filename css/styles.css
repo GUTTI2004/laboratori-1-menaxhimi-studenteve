@@ -85,3 +85,42 @@ button:hover{
   .btn-modifiko:hover {
     background: #d4e4ff;
   }
+
+  /* Numërimi i studentëve */
+
+.statistika {
+    margin-top: 25px;
+    font-weight: 600;
+  }
+  
+  #numriStudenteve {
+    color: #174a8b;
+    font-size: 20px;
+  }
+  
+  /* Kërkimi */
+  
+  label[for="kerko"] {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  
+  #kerko {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+  }
+  
+  /* Mesazhet informuese */
+  
+  #mesazhi {
+    color: #64748b;
+    font-style: italic;
+    margin-top: 12px;
+  }
