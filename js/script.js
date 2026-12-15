@@ -18,6 +18,27 @@ formulari.addEventListener("submit", function (event) {
   const emriStudentit = document.createElement("span");
   emriStudentit.textContent = emri;
 
+  // Grupi i butonave
+  const veprimet = document.createElement("div");
+  veprimet.className = "veprimet";
+
+  // Butoni Modifiko
+  const butoniModifiko = document.createElement("button");
+  butoniModifiko.textContent = "Modifiko";
+  butoniModifiko.type = "button";
+  butoniModifiko.className = "btn-modifiko";
+
+  butoniModifiko.addEventListener("click", function () {
+    const emriIRi = prompt(
+      "Shkruaj emrin e ri të studentit:",
+      emriStudentit.textContent
+    );
+
+    if (emriIRi !== null && emriIRi.trim() !== "") {
+      emriStudentit.textContent = emriIRi.trim();
+    }
+  });
+
   // Butoni Fshi
   const butoniFshi = document.createElement("button");
   butoniFshi.textContent = "Fshi";
@@ -28,10 +49,16 @@ formulari.addEventListener("submit", function (event) {
     studenti.remove();
   });
 
+  // Vendosim butonat paralel
+  veprimet.appendChild(butoniModifiko);
+  veprimet.appendChild(butoniFshi);
+
+  // Shtojmë studentin në listë
   studenti.appendChild(emriStudentit);
-  studenti.appendChild(butoniFshi);
+  studenti.appendChild(veprimet);
   lista.appendChild(studenti);
 
+  // Pastrojmë formularin
   formulari.reset();
   fushaEmrit.focus();
 });
